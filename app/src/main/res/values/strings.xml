@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MealDecider</string>
+    <string name="notification_channel_name">Meal Reminders</string>
+    <string name="notification_channel_desc">Daily meal suggestion reminders</string>
+</resources>
